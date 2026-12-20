@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+/*
+ * MOTRIX Global Stylesheet
+ * Base layer defaults and reusable typography hierarchy classes.
+ */
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    min-height: 100vh;
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    font-size: var(--text-body);
+    line-height: var(--leading-normal);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--color-primary);
+    letter-spacing: -0.02em;
+  }
+
+  ::selection {
+    background-color: var(--color-accent-soft);
+    color: var(--color-primary);
+  }
+}
+
+@layer components {
+  .motrix-display {
+    font-size: var(--text-display);
+    font-weight: 700;
+    line-height: var(--leading-tight);
+    letter-spacing: -0.03em;
+    color: var(--color-primary);
+  }
+
+  .motrix-page-title {
+    font-size: var(--text-page);
+    font-weight: 700;
+    line-height: var(--leading-tight);
+    letter-spacing: -0.025em;
+    color: var(--color-primary);
+  }
+
+  .motrix-section-title {
+    font-size: var(--text-section);
+    font-weight: 600;
+    line-height: var(--leading-snug);
+    letter-spacing: -0.02em;
+    color: var(--color-primary);
+  }
+
+  .motrix-card-title {
+    font-size: var(--text-card);
+    font-weight: 600;
+    line-height: var(--leading-snug);
+    letter-spacing: -0.01em;
+    color: var(--color-primary);
+  }
+
+  .motrix-body {
+    font-size: var(--text-body);
+    font-weight: 400;
+    line-height: var(--leading-normal);
+    color: var(--color-text-primary);
+  }
+
+  .motrix-supporting {
+    font-size: var(--text-support);
+    font-weight: 400;
+    line-height: var(--leading-normal);
+    color: var(--color-text-secondary);
+  }
+
+  .motrix-label {
+    font-size: var(--text-label);
+    font-weight: 500;
+    line-height: var(--leading-snug);
+    color: var(--color-text-primary);
+  }
+
+  .motrix-meta {
+    font-size: var(--text-meta);
+    font-weight: 500;
+    line-height: var(--leading-snug);
+    color: var(--color-text-secondary);
+  }
+}

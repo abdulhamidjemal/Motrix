@@ -1,0 +1,101 @@
+/*
+ * MOTRIX Design System v1.0 — Design Tokens
+ * Centralized tokens compatible with Tailwind CSS v4 (@theme) and standard CSS custom properties.
+ */
+
+@theme {
+  /* Brand & Neutral Colors */
+  --color-primary: #171C24;
+  --color-primary-light: #293241;
+  --color-accent: #F97316;
+  --color-accent-hover: #EA580C;
+  --color-accent-soft: #FFF7ED;
+  --color-accent-border: #FED7AA;
+
+  --color-background: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #F1F5F9;
+
+  --color-text-primary: #1E293B;
+  --color-text-secondary: #64748B;
+  --color-text-muted: #94A3B8;
+
+  --color-border: #E2E8F0;
+  --color-border-strong: #CBD5E1;
+
+  /* Semantic Colors */
+  --color-success: #16A34A;
+  --color-success-soft: #F0FDF4;
+  --color-success-border: #BBF7D0;
+  --color-success-text: #15803D;
+
+  --color-warning: #D97706;
+  --color-warning-soft: #FFFBEB;
+  --color-warning-border: #FDE68A;
+  --color-warning-text: #B45309;
+
+  --color-danger: #DC2626;
+  --color-danger-hover: #B91C1C;
+  --color-danger-soft: #FEF2F2;
+  --color-danger-border: #FECACA;
+  --color-danger-text: #B91C1C;
+
+  --color-info: #0284C7;
+  --color-info-soft: #F0F9FF;
+  --color-info-border: #BAE6FD;
+  --color-info-text: #0369A1;
+
+  /* Typography */
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Border Radius */
+  --radius-sm: 0.375rem;   /* 6px — badges, compact controls */
+  --radius-md: 0.5rem;     /* 8px — buttons, inputs */
+  --radius-lg: 0.75rem;    /* 12px — cards */
+  --radius-xl: 1rem;       /* 16px — elevated panels, modals */
+  --radius-full: 9999px;
+
+  /* Elevation / Shadows */
+  --shadow-xs: 0 1px 2px 0 rgb(23 28 36 / 0.04);
+  --shadow-card: 0 1px 3px 0 rgb(23 28 36 / 0.05), 0 1px 2px -1px rgb(23 28 36 / 0.04);
+  --shadow-dropdown: 0 4px 12px -2px rgb(23 28 36 / 0.08), 0 2px 4px -2px rgb(23 28 36 / 0.04);
+  --shadow-elevated: 0 12px 24px -6px rgb(23 28 36 / 0.12), 0 4px 8px -4px rgb(23 28 36 / 0.06);
+}
+
+:root {
+  /* Spacing Scale */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+
+  /* Typography Scale */
+  --text-display: clamp(2rem, 1.5rem + 2vw, 3rem);
+  --text-page: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+  --text-section: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem);
+  --text-card: 1.0625rem;   /* 17px */
+  --text-body: 0.9375rem;   /* 15px */
+  --text-support: 0.875rem; /* 14px */
+  --text-label: 0.8125rem;  /* 13px */
+  --text-meta: 0.75rem;     /* 12px */
+
+  /* Line Heights */
+  --leading-tight: 1.15;
+  --leading-snug: 1.3;
+  --leading-normal: 1.55;
+
+  /* Transitions */
+  --duration-fast: 150ms;
+  --duration-base: 200ms;
+  --duration-slow: 300ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --transition-fast: var(--duration-fast) var(--ease-standard);
+  --transition-base: var(--duration-base) var(--ease-standard);
+  --transition-slow: var(--duration-slow) var(--ease-standard);
+}
